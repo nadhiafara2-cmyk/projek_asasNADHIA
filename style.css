@@ -1,0 +1,129 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #eef8ff;
+    color: #29445c;
+}
+
+header {
+    background: #8ecae6;
+    color: white;
+    text-align: center;
+    padding: 45px 20px;
+}
+
+header h1 {
+    font-size: 35px;
+    margin-bottom: 10px;
+}
+
+nav {
+    background: #ffffff;
+    text-align: center;
+    padding: 20px;
+    position: sticky;
+    top: 0;
+}
+
+nav a {
+    text-decoration: none;
+    color: #35718e;
+    margin: 0 20px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #8ecae6;
+}
+
+.hero {
+    background: #d8efff;
+    text-align: center;
+    padding: 65px 20px;
+    margin: 25px;
+    border-radius: 15px;
+}
+
+.hero h2 {
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    margin: 10px;
+}
+
+section {
+    padding: 35px;
+    margin: 25px;
+}
+
+section h2 {
+    text-align: center;
+    margin-bottom: 25px;
+    color: #35718e;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+th {
+    background: #8ecae6;
+    color: white;
+    padding: 18px;
+}
+
+td {
+    padding: 18px;
+    text-align: center;
+    border-bottom: 1px solid #dcecf5;
+}
+
+tr:hover {
+    background: #e4f5ff;
+}
+
+.container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+}
+
+.card {
+    background: #a2d2ff;
+    padding: 30px;
+    width: 30%;
+    text-align: center;
+    border-radius: 12px;
+    box-shadow: 0 3px 10px #c9dce8;
+    font-weight: bold;
+}
+
+#kontak {
+    background: #d8efff;
+    text-align: center;
+    border-radius: 15px;
+}
+
+#kontak p {
+    margin: 10px;
+}
+
+footer {
+    background: #8ecae6;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
